@@ -88,7 +88,7 @@
 
 </div>
 
-### 404 Hub
+### Sektor Gaza Group
 
 A Brazilian programming, software and hardware community focused on technology and development.
 
@@ -96,9 +96,9 @@ A Brazilian programming, software and hardware community focused on technology a
 
 <!-- Adicione o link do servidor/site aqui: [Join the community](https://...) -->
 
-### Rem Bot
+### Discord Bots Developement
 
-A Discord bot developed with Python and discord.py, featuring moderation, tickets, slash commands, embeds and server utilities.
+Software Developer specializing in Discord bot development with Python and discord.py.
 
 **Stack:** Python • discord.py • Discord API
 
